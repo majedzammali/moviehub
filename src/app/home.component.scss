@@ -1,0 +1,8 @@
+.hero { padding: 1rem; border-radius: 12px; }
+.hero h2 { margin: 0 0 .25rem 0; font-size: 1.25rem; }
+.movies-grid { display: grid; gap: 1rem; }
+.movie-card { border-radius: 10px; overflow: hidden; }
+.movie-poster { height:160px; background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.5)); }
+.movie-body { padding: .6rem; }
+.btn-link { color: var(--accent); }
+.btn-primary { padding:.4rem .6rem; border-radius:8px; background: var(--accent); color:#fff; border:0; }
